@@ -101,22 +101,5 @@ public class Robot extends TimedRobot {
     /**
      * Disabled periodic hook.
      */
-    @Override
-    public void disabledPeriodic() {
-    }
-
-    /**
-     * Test mode initialization hook. Clears all scheduled commands.
-     */
-    @Override
-    public void testInit() {
-        CommandScheduler.getInstance().cancelAll();
-    }
-
-    /**
-     * Test periodic hook.
-     */
-    @Override
-    public void testPeriodic() {
-    }
+   
 }
